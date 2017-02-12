@@ -1,0 +1,25 @@
+Cây sinh trưởng phải mất tối thiểu 3 năm mới cho <strong>củ tam thất hoang</strong> có thể thu hoạch và những loại củ lâu năm có thể lên tới hàng chục năm do chúng phân bố rất sâu trong các khu rừng già tại nước ta.
+Do đặc tính quý hiếm nhất là với những loại củ có kích thước lớn lại càng được ưa chuộng hơn cả do dùng để ngâm rượu uống cực tốt với sưc khỏe nhất là với ai thường xuyên bị đau nhức xương khớp thì việc dùng mỗi ngày cho thấy hiệu quả cực cao. Không những thế còn giúp tiêu hóa tốt cùng với công dụng bổ máu.
+<img src="http://tinsuckhoedoisong.com/wp-content/uploads/tam-that-rung-tuoi-hoang-den-tinsuckhoedoisong-16.jpg" alt="tac dung cua tam that den" width="510" height="380" />
+Người ta dùng <strong><a href="http://tinsuckhoedoisong.com/bai-thuoc/tac-dung-cua-tam-that-mat-ong-ban-nen-biet" target="_blank">tam thất mật ong</a></strong><strong> điều trị ung thư</strong> bằng cách lấy bột sống uống bằng thìa nhỏ chiêu với nước lọc nguội hoặc dùng dạng thái lát ngậm nhai rồi nuốt. Trên thực tế một số người nhai tam thất sống đã bị rộp niêm mạc miệng, vì vậy có thể dùng bột hoặc thái lát tam thất hãm với nước sôi uống cả nước nhai cả bã vừa đơn giản giữ được hương vị, hoạt chất dễ bay hơi không mất đi, vừa có tác dụng điều trị bệnh tốt.
+Ngoài cây tam thất (Panax pseudoginseng Wall) kể trên còn có 2 loại tam thất mọc hoang:
+- Vũ diệp tam thất còn gọi là tam thất rừng có tên khoa học Panax bipinna tifidus Seem có rễ củ nhiều đốt.
+- Cây <strong>tam thất hoang</strong> ở vùng Hà Giang, Lào Cai có tên khoa học Panax pseudoginseng Nees.
+Hai cây này công dụng như cây tam thất nhưng rễ củ dài nhiều đốt.
+<img src="http://tinsuckhoedoisong.com/wp-content/uploads/tam-that-rung-tuoi-hoang-den-tinsuckhoedoisong-14.jpg" alt="tam that den co tac dung gi" width="510" height="380" />
+Cần phân biệt một số cây có tên là “tam thất” hoặc các cây lấy củ giả làm tam thất để bán ngoài thị trường:
+- Cây hổ trượng (cốt khí củ, điền thất nam) có tên khoa học là Polygonum cuspidatum Sieb et Zucc, họ Polygonaceae.
+Rễ củ cây này dài ngắn không đều, <strong><a href="http://tinsuckhoedoisong.com/bai-thuoc/cach-su-dung-tam-that-co-hieu-qua-nhat-cho-moi-nguoi" target="_blank">su dung tam that</a></strong> mặt ngoài màu nâu vàng, mùi không rõ vị hơi đắng, dùng điều trị phong thấp đau nhức xương, viêm gan, mhiễm trùng đường tiểu tiện.
+- Cây <strong>thổ tam thất</strong> có tên khoa học là Gynura segetum (L.) Merr. hoặc Gynura pinnatifida thuộc họ Cúc (Compositae), lá và rễ dùng làm thuốc cầm máu, điều trị rắn cắn.
+- Tam thất gừng (tam thất nam, khương tam thất) có tên khoa học là Staplianthus thorlii Gagnep. thuộc họ gừng Zingiberaceae. Lá mọc thẳng từ thân rễ, phiến lá nguyên thân dài, hình mác hẹp đầu nhọn màu nâu tím. Củ rễ hình tròn thuôn một đầu hoặc hình trứng nhẵn, mặt ngoài màu vàng nhạt, thịt màu trắng ngà, vị cay nóng. Rễ tam thất gừng dùng điều trị nôn mửa, kinh nguyệt không đều, đau bụng kinh.
+- Cây ngải tím (nghệ đen, nga truật) có tên khoa học Curcuma zedoaria Rose họ Zingiberaceae.
+Củ khô rất cứng, vỏ ngoài màu nâu, có mùi thơm đặc biệt củ hình con quay (người ta hay làm giả tam thất bắc để bán). Củ này dùng điều trị ứ huyết bế kinh, đau bụng vùng dưới.
+<img src="http://tinsuckhoedoisong.com/wp-content/uploads/tam-that-rung-tuoi-hoang-den-tinsuckhoedoisong-11.jpg" alt="củ tam thất đen được mua nhiều" width="510" height="380" />
+Theo y học hiện đại, tam thất có các tác dụng sau:
+- Bảo vệ tim chống lại những tác nhân gây loạn nhịp. Chất noto ginsenosid trong tam thất có tác dụng giãn mạch, ngăn ngừa xơ vữa động mạch, <strong><a href="http://tinsuckhoedoisong.com/bai-thuoc/cu-tam-that-chua-benh-gi-va-cach-su-dung-nhu-the-nao" target="_blank">củ tam thất ngâm rượu</a></strong> tăng khả năng chịu đựng của cơ thể khi bị thiếu ôxy (tránh choáng khi mất nhiều máu). Nó cũng ức chế khả năng thẩm thấu của mao mạch; hạn chế các tổn thương ở vỏ não do thiếu máu gây ra.
+- Cầm máu, tiêu máu, tiêu sưng: điều trị các trường hợp chảy máu do chấn thương (kể cả nội tạng), tiêu máu ứ (do phẫu thuật, va dập gây bầm tím phần mềm).
+- Kích thích miễn dịch.
+- Tác dụng với thần kinh: Dịch chiết rễ tam thất có tác dụng gây hưng phấn thần kinh. Nhưng dịch chất chiết lá tam thất lại có tác dụng ngược lại: kéo dài tác dụng của thuốc an thần.
+- Giảm đau: Dịch chiết của rễ, thân lá, tam thất đều có tác dụng giảm đau rõ rệt.
+Rất dễ để nhận biết tam thất rừng qua hình dạng bên ngoài thân dài với nhiều mấu nhỏ khác biệt hẳn so với củ được trồng, vị thì rất đăng nhưng lâu sẽ thấy ngọt dần cũng là điểm đặc biệt.
+Nếu đem so sánh với các loại dược liệu khác thì sẽ thấy rằng ngay cả trong đông y cũng coi <a href="http://tinsuckhoedoisong.com/" data-cke-saved-href="http://tinsuckhoedoisong.com"><strong>tác dụng của củ tam thất hoang</strong></a> quý hiếm không khác gì so với sâm ngọc linh. Cũng chứa những hoạt chất đại bổ đặc biệt với những ai bị mắc phải bệnh ung thư hay suy gan giai đoạn cuối sẽ biết rõ điều này nhất.
